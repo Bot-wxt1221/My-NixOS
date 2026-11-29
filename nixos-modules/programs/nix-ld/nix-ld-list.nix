@@ -49,7 +49,7 @@ with pkgs;
   gdk-pixbuf
   glib
   gtk3
-  openssl_3_6
+  openssl
   libGL
   libappindicator-gtk3
   vulkan-loader
