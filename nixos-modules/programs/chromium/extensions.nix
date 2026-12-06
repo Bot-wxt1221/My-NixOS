@@ -30,7 +30,7 @@
   {
     id = "dhdgffkkebhmkfjojejmpbldmpobfkfo";
     crxPath = pkgs.fetchurl {
-      url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZJen4I-8ps__kMWmCw1jjq8T2hyLOaC_upBGi65ow0zukOpQ-zs6poirdYAVEsi-qfAbCW0I2IXYYpLTGTqp5X1wCYIbzxCKUQvwZXUKUDBlAxV6HI3qQGyOyuzts0AxlKa5ZBbgQ1Oe-qdDuZx0Tx7YuzCnVEb/DHDGFFKKEBHMKFJOJEJMPBLDMPOBFKFO_5_5_1_0.crx";
+      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MPKb9Q3wBeWEiHFdl1LriXgvXVQu6UsRY2MfnZjGvZeyhaNh7AmeXhfyZEol3HhNOsAo94_SK8Cng5qdM7hMwFiQSo5ZA9xsXwy3S2r5aZaE4I_fTifLoYM1aJTCYIAxlKa5XiouS7KvH2Uvm0XCWShIOW43QMR/DHDGFFKKEBHMKFJOJEJMPBLDMPOBFKFO_5_5_1_0.crx";
       name = "dhdgffkkebhmkfjojejmpbldmpobfkfo.crx";
       hash = "sha256-tRZ5N4F+Y2reukYu2b+bMv8BwoiPeKmvxqpPjmVf6HI=";
     };
@@ -84,7 +84,7 @@
   {
     id = "aapbdbdomjkkjkaonfhkkikfgjllcleb";
     crxPath = pkgs.fetchurl {
-      url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZIy_y7XIRqFLBT5litTsJ8Khg8iAV7i1VopCADJGkJmEqnNaeza89mHKQGDF7c4M-rEwaLmsIq1vn4sQGLV4KceX-bvgtU1Wi2NxZFGS0woykAwRodHdKnMvRB-XlYAxlKa5VUyFpVeD15tCnmTRitxqWnGkFqS/AAPBDBDOMJKKJKAONFHKKIKFGJLLCLEB_2_0_18_0.crx";
+      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MNAw3wnucdrQ_cyD_cQY1zUOnMNeNYogHBLRDk0b5lE61TN_H6pBRkGbKPgTuS5mFD_TEkdfFvoFPVRI9Soa1mDBERu5t9v0CHb2zi47JpxkUJDo2l2LRa7a-6U9WYAxlKa5YvO1MOPaZxYLxJFREpbdgLJX0Fm/AAPBDBDOMJKKJKAONFHKKIKFGJLLCLEB_2_0_18_0.crx";
       name = "aapbdbdomjkkjkaonfhkkikfgjllcleb.crx";
       hash = "sha256-8nF+BuAcRYlZ9ZNcResr/5KGymbP8PxRmAgD86Pb0f0=";
     };
