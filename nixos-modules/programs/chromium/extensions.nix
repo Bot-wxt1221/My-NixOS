@@ -21,7 +21,7 @@
   {
     id = "bfbmjmiodbnnpllbbbfblcplfjjepjdn";
     crxPath = pkgs.fetchurl {
-      url = "https://clients2.googleusercontent.com/crx/blobs/ARGaeZJXDw4cSyNVe-O6oJk0vfaeotznxZDsJu3ylgyOJSZBiro9GP5qG_jlsmmIqLXVquv5jxQODERXQbtV6X_szhpP1jgk-GqPys8Sl7Ahld8mwW02pcLGJtaTl-qbx_JMAMZSmuUy9-gYsmkG14DdZtaCw5bftC7hCQ/BFBMJMIODBNNPLLBBBFBLCPLFJJEPJDN_4_7_4_0.crx";
+      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MONkwTzpmCn5KETg3UmJ1OC447MmD2BdCMQdX2WKBCOVScvkT_V6OtK0EcbKrmeylFsXSmYVXorcU24y_fNPLazCiWxcFsx9TvSX_P9PRsC1v9S3_CuAMMudmPPHzu7AMZSmuVMx9TdmXyNHtC7KOMHdwjYmAst7Q/BFBMJMIODBNNPLLBBBFBLCPLFJJEPJDN_4_7_4_0.crx";
       name = "bfbmjmiodbnnpllbbbfblcplfjjepjdn.crx";
       hash = "sha256-bJ9zJ1YQTiPDvL3h0Foy92ge66BVeICKwOAP2mouYNs=";
     };
