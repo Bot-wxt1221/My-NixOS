@@ -21,11 +21,11 @@
   {
     id = "bfbmjmiodbnnpllbbbfblcplfjjepjdn";
     crxPath = pkgs.fetchurl {
-      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MONkwTzpmCn5KETg3UmJ1OC447MmD2BdCMQdX2WKBCOVScvkT_V6OtK0EcbKrmeylFsXSmYVXorcU24y_fNPLazCiWxcFsx9TvSX_P9PRsC1v9S3_CuAMMudmPPHzu7AMZSmuVMx9TdmXyNHtC7KOMHdwjYmAst7Q/BFBMJMIODBNNPLLBBBFBLCPLFJJEPJDN_4_7_4_0.crx";
+      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MMmPaAz_joXmjmDqbDMOXk7sEBl6vcGJYRZZuPLtZEUW7860lhe7kPA_j5lkBh86qq2lVNJv66uVDD4gAtkbm7-G7_EVquZBfAC1TuUfSSQAzcxzFRDiIizRsVHzqg3AMZSmuW8g6DLu93iPgg_E18wiPD6dVJyvg/BFBMJMIODBNNPLLBBBFBLCPLFJJEPJDN_4_7_5_0.crx";
       name = "bfbmjmiodbnnpllbbbfblcplfjjepjdn.crx";
-      hash = "sha256-bJ9zJ1YQTiPDvL3h0Foy92ge66BVeICKwOAP2mouYNs=";
+      hash = "sha256-Bki/L/ZJ9TbE56doS5PTkwtDzpndOHa4jchw3a7xvm8=";
     };
-    version = "4.7.4";
+    version = "4.7.5";
   }
   {
     id = "dhdgffkkebhmkfjojejmpbldmpobfkfo";
@@ -66,11 +66,11 @@
   {
     id = "oboonakemofpalcgghocfoadofidjkkk";
     crxPath = pkgs.fetchurl {
-      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MM8cHArfetZDdMx04zfn7RcUE1x05JqYfcez9BAebLDwQ7ZDo5GVNt5un-7XLIJ6oKMqdneFzqwdRMaC5VXrzTZrUC46A-c1idx75NuPP_XjWOKK1zG4xmrWMYPFpAAxlKa5TvcaffQBM7jAJ7ElPzEDdUrsy7J/OBOONAKEMOFPALCGGHOCFOADOFIDJKKK_1_10_5_0.crx";
+      url = "https://clients2.googleusercontent.com/crx/blobs/AVFY1MO4v9XSM4OxEcgI_DzHATm7KDzLkhfZFqmh1J4mPtgY1tGD-ljQ21Ch2y64Nsv_0Q1_KSOzRjFMlV2s4l7jE_xeM1sy8K8TLXZtLC1ScK1y9dTiCNvmslR2ZaC7fVEAxlKa5dhZG2XR4iXHKChshrRtifsiwhPA/OBOONAKEMOFPALCGGHOCFOADOFIDJKKK_1_10_5_1.crx";
       name = "oboonakemofpalcgghocfoadofidjkkk.crx";
-      hash = "sha256-QeGkbYJceSONDfwWzBrHMQJlSpeJIRgM0p5iu+7wbsQ=";
+      hash = "sha256-2W9ff0FSI2nDbDluHN1PXx7k6Tql9DT9Hzzl1kkIpRA=";
     };
-    version = "1.10.5";
+    version = "1.10.5.1";
   }
   {
     id = "jnbbnacmeggbgdjgaoojpmhdlkkpblgi";
